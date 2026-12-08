@@ -7,9 +7,12 @@ services:
     ports:
       - ${DATAHUB_PORT:-8000}:8000
     volumes:
-      - ./data:/app/data/
       - ./src:/app/src/
       - ./docs:/app/docs/
+      - ./data:/app/data/
+      - ./CHANGELOG.md:/app/CHANGELOG.md
+      - ./requirements.txt:/app/requirements.txt
+      - ./pyproject.toml:/app/pyproject.toml
 
   postgis:
     image: postgis/postgis:18-3.6

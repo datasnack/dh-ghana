@@ -236,3 +236,4 @@ pgdata/
 data/datalayers/
 *.dump
 /docker-compose.override.yml
+*.override.yaml
