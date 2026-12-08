@@ -1,4 +1,4 @@
-from datalayers.datasources.copernicus_layer import CopernicusLayer
+from datahub.datalayers.datasources.copernicus_layer import CopernicusLayer
 
 class CopernicusSparse(CopernicusLayer):
 

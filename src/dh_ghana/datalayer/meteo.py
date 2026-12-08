@@ -2,7 +2,7 @@ import datetime as dt
 
 from meteostat import Stations
 
-from datalayers.datasources.meteostat_layer import MeteostatLayer
+from datahub.datalayers.datasources.meteostat_layer import MeteostatLayer
 
 
 class Meteo(MeteostatLayer):

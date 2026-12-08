@@ -2,8 +2,8 @@ import re
 import os
 import numpy as np
 
-from datalayers.datasources.tiff_layer import TiffLayer
-from datalayers.datasources.base_layer import BaseLayer, LayerValueType
+from datahub.datalayers.datasources.tiff_layer import TiffLayer
+from datahub.datalayers.datasources.base_layer import BaseLayer, LayerValueType
 
 
 class WorldpopPopd(TiffLayer):

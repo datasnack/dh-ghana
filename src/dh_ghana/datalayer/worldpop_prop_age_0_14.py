@@ -1,5 +1,5 @@
-from datalayers.models import Datalayer
-from datalayers.datasources.base_layer import (
+from datahub.datalayers.models import Datalayer
+from datahub.datalayers.datasources.base_layer import (
     BaseLayer,
     LayerTimeResolution,
     LayerValueType,

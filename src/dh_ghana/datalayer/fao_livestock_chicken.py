@@ -2,12 +2,12 @@ import os
 import re
 
 import numpy as np
-from datalayers.datasources.base_layer import (
+from datahub.datalayers.datasources.base_layer import (
     BaseLayer,
     LayerTimeResolution,
     LayerValueType,
 )
-from datalayers.datasources.tiff_layer import TiffLayer
+from datahub.datalayers.datasources.tiff_layer import TiffLayer
 
 
 class FaoLivestockChicken(TiffLayer):

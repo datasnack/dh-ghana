@@ -1,5 +1,5 @@
-from datalayers.datasources.dhs_layer import DhsLayer
-from datalayers.datasources.base_layer import LayerValueType
+from datahub.datalayers.datasources.dhs_layer import DhsLayer
+from datahub.datalayers.datasources.base_layer import LayerValueType
 
 
 class DhsGini(DhsLayer):

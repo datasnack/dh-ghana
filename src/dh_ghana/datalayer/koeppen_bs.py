@@ -1,4 +1,4 @@
-from datalayers.datasources.koeppen_layer import KoeppenLayer
+from datahub.datalayers.datasources.koeppen_layer import KoeppenLayer
 
 
 class KoeppenBs(KoeppenLayer):

@@ -5,7 +5,7 @@ from pathlib import Path
 import pandas as pd
 import numpy as np
 
-from datalayers.datasources.tiff_layer import TiffLayer
+from datahub.datalayers.datasources.tiff_layer import TiffLayer
 
 
 class WorldpopAge(TiffLayer):

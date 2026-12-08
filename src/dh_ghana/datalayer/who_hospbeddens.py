@@ -1,7 +1,7 @@
 import pandas as pd
 
-from shapes.models import Shape
-from datalayers.datasources.base_layer import BaseLayer
+from datahub.shapes.models import Shape
+from datahub.datalayers.datasources.base_layer import BaseLayer
 
 
 class WhoHospbeddens(BaseLayer):
