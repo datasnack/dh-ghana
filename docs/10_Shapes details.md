@@ -1,8 +1,8 @@
 ---
-title: Shapefile History
+title: Shapefile details
 ---
 
-# Shapefile History
+# Shapefile details
 
 [Ghana](https://en.wikipedia.org/wiki/Ghana) is a West African country bordered by Burkina Faso to the north, Togo to the east, and Côte d'Ivoire to the west, with a southern coastline along the Gulf of Guinea. The landscape transitions from coastal plains in the south through forested highlands in the center to northern savanna regions. Most of the population is concentrated in the southern half, particularly around the capital Accra on the coast and the inland commercial center of Kumasi.
 
@@ -31,16 +31,6 @@ The `keys` assigned to each spatial unit in our **Demo Data Hub** follow the [p-
 P-codes are unique geographic identifiers - typically alphanumeric - that designate specific places, points, positions, or features on a map or within a database. Each administrative unit is assigned exactly one p-code, reflecting a hierarchical structure in which lower-level codes incorporate those of higher-level units. A global list of p-codes is available via the the [*Humanitarian Data Exchange Platform*](https://data.humdata.org/dataset/global-pcodes).
 
 Within national reference systems, unique identifiers may differ from the p-code. As such, the p-code should be regarded as a recommendation and as part of an international reference framework.
-
-<br>
-
-
-### Ghana administrative devisions under development
-
-In 2019, the number of regions in Ghana increased from 10 to 16. 173 districts existed in 2010 and 216 districts in 2017. Their number has grown to 260 by splits in 2018 and 2019. Guan was inaugurated as the 261st district in October 2021.
-
-
-{% icon "hourglass" size=16 %} More detailed description coming soon...
 
 <br>
 <br>

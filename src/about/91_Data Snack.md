@@ -1,5 +1,5 @@
 ---
-title: Data Snack Summary
+title: Data Snack summary
 ---
 
 # Data Snack
@@ -30,7 +30,7 @@ title: Data Snack Summary
 {% icon "feed-person" size=16 %} [LinkedIn](https://www.linkedin.com/in/juliane-boenecke/) | [ORCID](https://orcid.org/0000-0002-6327-8152) | [ResearchGate](https://www.researchgate.net/profile/Juliane-Boenecke-2) | [Bluesky](https://bsky.app/profile/jlnbnck.bsky.social)
 
 
-**Jonathan Ströbele** | BA, MSc | holds a MSc in Computer Science from Hamburg University of Applied Sciences (HAW Hamburg), where he also completed his BA in Technical Computer Science. Before his studies he worked several years in the field of web development where he designed and built complex web applications for clients from various domains. This laid the foundation for a profound passion for open source, user-centered design, and participatory software development. During his Masters he worked as a research associate in different international, multi-domain projects, where he primarily focused on the development of a user-driven GIS web application (Data Hub) for processing heterogeneous data aiding epidemiological research and field work. Since 2023 he works as a computer scientist in the field of Global Health research, affiliated to the BNITM (Department Infectious Disease Epidemiology, 2023) and Charité Center for Global Health (visiting researcher at Institute of Virology, 2024), to continue developing the GIS framework and innovative software solutions in an interdisciplinary setting.
+**Jonathan Ströbele** | BSc, MSc | holds a MSc in Computer Science from Hamburg University of Applied Sciences (HAW Hamburg), where he also completed his BSc in Technical Computer Science. Before his studies he worked several years in the field of web development where he designed and built complex web applications for clients from various domains. This laid the foundation for a profound passion for open source, user-centered design, and participatory software development. During his Masters he worked as a research associate in different international, multi-domain projects, where he primarily focused on the development of a user-driven GIS web application (Data Hub) for processing heterogeneous data aiding epidemiological research and field work. Since 2023 he works as a computer scientist in the field of Global Health research, affiliated to the BNITM (Department Infectious Disease Epidemiology, 2023) and Charité Center for Global Health (visiting researcher at Institute of Virology, 2024), to continue developing the GIS framework and innovative software solutions in an interdisciplinary setting.
 
 {% icon "feed-person" size=16 %} [LinkedIn](https://de.linkedin.com/in/jonathan-stroebele/) | [ORCID](https://orcid.org/0000-0002-9757-8030) | [ResearchGate]('https://www.researchgate.net/profile/Jonathan-Stroebele) | [GitHub](https://github.com/stroebjo) | [Mastodon](https://norden.social/@stroebjo)
 
