@@ -1,4 +1,4 @@
-# Welcome to Data Hub Demo for Ghana!
+# Welcome to Demo Data Hub for Ghana!
 
 <!-- Integration of Grey Info Box design "alert-primary" -->
 <div class="alert alert-primary" role="alert">
