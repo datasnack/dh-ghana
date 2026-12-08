@@ -10,6 +10,7 @@ from datahub.datalayers.datasources.tiff_layer import TiffLayer
 class LitmodDczLim2025(TiffLayer):
     def __init__(self) -> None:
         super().__init__()
+        self.value_type = LayerValueType.INTEGER
 
     def download(self):
         url = "https://github.com/ahyoung-lim/Arbo_riskmaps_public/raw/refs/heads/main/outputs/Rasters/DCZ_binmap_mean.tif"

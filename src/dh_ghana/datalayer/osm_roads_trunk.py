@@ -8,7 +8,7 @@ from datahub.datalayers.datasources.base_layer import BaseLayer, LayerValueType
 class OsmRoadsTrunk(BaseLayer):
     def __init__(self) -> None:
         super().__init__()
-        self.value_type = LayerValueType.BINARY
+        self.value_type = LayerValueType.BOOL
         self.raw_vector_data_table = True
 
     def download(self):

@@ -8,7 +8,7 @@ from datahub.datalayers.datasources.base_layer import (
 class LitdataVectorcontrol(BaseLayer):
     def __init__(self) -> None:
         super().__init__()
-        self.value_type = LayerValueType.BINARY
+        self.value_type = LayerValueType.BOOL
 
     def download(self):
         pass

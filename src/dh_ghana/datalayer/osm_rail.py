@@ -9,7 +9,7 @@ class OsmRail(BaseLayer):
     def __init__(self) -> None:
         super().__init__()
 
-        self.value_type = LayerValueType.BINARY
+        self.value_type = LayerValueType.BOOL
 
         # table name for the cleaned records
         # can not be osm_airports. this name is used for the parameter!

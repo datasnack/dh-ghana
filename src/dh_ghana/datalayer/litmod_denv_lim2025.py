@@ -11,6 +11,7 @@ from datahub.datalayers.datasources.tiff_layer import TiffLayer
 class LitmodDenvLim2025(TiffLayer):
     def __init__(self) -> None:
         super().__init__()
+        self.value_type = LayerValueType.FLOAT
 
     def download(self):
         url = "https://github.com/ahyoung-lim/Arbo_riskmaps_public/raw/refs/heads/main/outputs/Rasters/DEN_riskmap_wmean_masked.tif"

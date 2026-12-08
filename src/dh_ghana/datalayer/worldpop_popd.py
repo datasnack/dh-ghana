@@ -10,7 +10,7 @@ class WorldpopPopd(TiffLayer):
     def __init__(self):
         super().__init__()
         self.value_type = LayerValueType.FLOAT
-        self.format_suffix = "entities/km²"
+        self.format_suffix = "n/km²"
 
     def download(self):
         for year in range(2010, 2020 + 1):

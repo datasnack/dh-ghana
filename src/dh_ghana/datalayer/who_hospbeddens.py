@@ -1,12 +1,14 @@
 import pandas as pd
 
 from datahub.shapes.models import Shape
-from datahub.datalayers.datasources.base_layer import BaseLayer
+from datahub.datalayers.datasources.base_layer import BaseLayer, LayerValueType
 
 
 class WhoHospbeddens(BaseLayer):
     def __init__(self) -> None:
         super().__init__()
+        self.value_type = LayerValueType.FLOAT
+        self.format_suffix = "n/10k"
 
     def download(self):
         pass

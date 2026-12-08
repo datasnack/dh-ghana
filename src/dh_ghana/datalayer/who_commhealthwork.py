@@ -1,12 +1,13 @@
 import pandas as pd
 
 from datahub.shapes.models import Shape
-from datahub.datalayers.datasources.base_layer import BaseLayer
+from datahub.datalayers.datasources.base_layer import BaseLayer, LayerValueType
 
 
 class WhoCommhealthwork(BaseLayer):
     def __init__(self) -> None:
         super().__init__()
+        self.value_type = LayerValueType.INTEGER
 
     def download(self):
         pass

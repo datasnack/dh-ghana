@@ -1,12 +1,14 @@
 import pandas as pd
 
 from datahub.shapes.models import Shape
-from datahub.datalayers.datasources.base_layer import BaseLayer
+from datahub.datalayers.datasources.base_layer import BaseLayer, LayerValueType
 
 
 class WhoNursmidwdens(BaseLayer):
     def __init__(self) -> None:
         super().__init__()
+        self.format_suffix = "n/10k"
+        self.value_type = LayerValueType.FLOAT
 
     def download(self):
         pass

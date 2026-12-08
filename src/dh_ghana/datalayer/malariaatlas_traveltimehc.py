@@ -1,16 +1,17 @@
-import re
 import os
+import re
 import subprocess
 from urllib.parse import urlparse
 
 import numpy as np
-
+from datahub.datalayers.datasources.base_layer import LayerValueType
 from datahub.datalayers.datasources.tiff_layer import TiffLayer
 
 
 class MalariaatlasTraveltimehc(TiffLayer):
     def __init__(self):
         super().__init__()
+        self.value_type = LayerValueType.FLOAT
         self.precision = 3  # to small value for rounding
         self.format_suffix = "minutes"
 

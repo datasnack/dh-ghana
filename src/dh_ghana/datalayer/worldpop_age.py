@@ -6,12 +6,15 @@ import pandas as pd
 import numpy as np
 
 from datahub.datalayers.datasources.tiff_layer import TiffLayer
+from datahub.datalayers.datasources.base_layer import LayerValueType
 
 
 class WorldpopAge(TiffLayer):
     def __init__(self):
         super().__init__()
         self._tmp = {}
+        self.format_suffix = "n"
+        self.value_type = LayerValueType.FLOAT
 
     def get_data_path(self) -> Path:
         return Path("./data/datalayers/worldpop_age/")

@@ -12,7 +12,7 @@ class WorldpopPopc(TiffLayer):
         self.value_type = LayerValueType.FLOAT
 
         self.precision = 0
-        self.format_suffix = "entities"
+        self.format_suffix = "n"
 
     def download(self):
         for year in range(2010, 2020 + 1):
