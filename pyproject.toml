@@ -3,10 +3,24 @@ name = "dh-ghana"
 dynamic = ["version"]
 description = "Instance of the Data Hub for Ghana."
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.14"
 
 dependencies = [
+    "datahub",
 ]
+
+[tool.uv.sources]
+datahub = { path = "../datahub", editable = true }
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.datahub]
+settings = "dh_ghana.settings"
 
 [tool.ruff]
 # Exclude a variety of commonly ignored directories.
@@ -32,70 +46,65 @@ exclude = [
 line-length = 88
 indent-width = 4
 
-target-version = "py312"
 
 [tool.ruff.lint]
 # Enable Pyflakes (`F`) and a subset of the pycodestyle (`E`)  codes by default.
 # Unlike Flake8, Ruff doesn't enable pycodestyle warnings (`W`) or
 # McCabe complexity (`C901`) by default.
-select = ["ALL"]
 ignore = [
-    "E501",   # Line to long
-    "D1",     # Missing Docstrings
-    "TD002",  # don't require author on TODO
-    "ANN001",
-    "ANN002",
-    "ANN003",
-    "ANN101",
-    "ANN201",
-
-    "TD003", # TODO: needs a link
-
-    "ERA001", # Commented out code
-
-    # Optional[type] = none should be type|None, though that misses the Optional charachter?
-    # see https://github.com/astral-sh/ruff/issues/4858
-    "UP007",
-
-    "PD901", # df is to a genreic variable name for dataframes
-
-    "ARG001", # unsuded function argument, but boilerplate code has sometimes unsused...
-
-    "TRY003", # Exceptions shoud be own class (but also catches ValueError)
-    "EM101",  # no f"string inside exeption init
-    "EM102",  # no string inside exception init
-
-
-    # ruff recommends to disable those
-    "COM812", # trailing comma
-    "ISC001", # single-line-implicit-string-concatenation
-
-    "PERF401", # prefere list comprehension
-
-    # those rule handle blank line before/after class and are in conflict
-    "D203",  # CONFIG: incompatible with D211
-    "D212",  # CONFIG: incompatible with D213
-
+  "E501", # Line to long
+  "D1", # Missing Docstrings
+  "TD002", # don't require author on TODO
+  "ANN001",
+  "ANN002",
+  "ANN003",
+  "ANN101",
+  "ANN201",
+  "TD003", # TODO: needs a link
+  "ERA001", # Commented out code  # Optional[type] = none should be type|None, though that misses the Optional character?  # see https://github.com/astral-sh/ruff/issues/4858
+  "UP007",
+  "PD901", # df is to a generic variable name for dataframes
+  "ARG001", # unused function argument, but boilerplate code has sometimes unused...
+  "TRY003", # Exceptions should be own class (but also catches ValueError)
+  "EM101", # no f"string inside exception init
+  "EM102", # no string inside exception init  # ruff recommends to disable those
+  "COM812", # trailing comma
+  "ISC001", # single-line-implicit-string-concatenation
+  "PERF401", # prefer list comprehension  # those rule handle blank line before/after class and are in conflict
+  "D203", # CONFIG: incompatible with D211
+  "D212", # CONFIG: incompatible with D213
 ]
+select = ["ALL"]
 
 # Allow fix for all enabled rules (when `--fix`) is provided.
 fixable = ["ALL"]
 unfixable = []
 
 [tool.ruff.lint.isort]
-split-on-trailing-comma = false
 combine-as-imports = false
 section-order = [
-    "future",
-    "standard-library",
-    "third-party",
-    "django",
-    "first-party",
-    "local-folder",
+  "future",
+  "standard-library",
+  "third-party",
+  "django",
+  "first-party",
+  "local-folder",
 ]
+split-on-trailing-comma = false
 
 [tool.ruff.lint.isort.sections]
 "django" = ["django"]
+
+[tool.ruff.lint.extend-per-file-ignores]
+"*_test.py" = ["S101"]
+
+[tool.ruff.lint.flake8-copyright]
+# Matches e.g.
+#   SPDX-FileCopyrightText: 2024 Jane Doe <jane@example.org>
+#   SPDX-FileCopyrightText: © 2021-2024 Jane Doe <jane@example.org>
+notice-rgx = '(?i)SPDX-FileCopyrightText:\s+(?:©\s+)?\d{4}(?:[-,]\s*\d{4})*'
+# skip tiny files like empty __init__.py (size in bytes)
+min-file-size = 1
 
 [tool.ruff.format]
 # Like Black, use double quotes for strings.
@@ -123,4 +132,10 @@ docstring-code-format = false
 # This only has an effect when the `docstring-code-format` setting is
 # enabled.
 docstring-code-line-length = "dynamic"
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "example.settings"
+# -- recommended but optional:
+python_files = ["test_*.py", "*_test.py", "testing/python/*.py"]
+
 
